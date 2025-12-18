@@ -1,0 +1,24 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio</title>
+</head>
+<body>
+  <h1>Bienvenue sur mon portfolio</h1>
+  <p>Nom : Michel Marguerite</p>
+  <p>Profil : Junior</p>
+
+  <h2>Projets</h2>
+  <ul>
+    <li>Projet 1 – </li>
+    <li>Projet 2 – </li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Email : marguerite.michel2904@gmail.com</p>
+</body>
+</html>
+
